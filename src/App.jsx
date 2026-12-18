@@ -1,4 +1,4 @@
-import { About, Contact, Footer, Header, Hero, ServiceBands, ServiceGrid, WhyUs } from './components'
+import { About, Chatbot, Contact, Footer, Header, Hero, ServiceBands, ServiceGrid, WhyUs } from './components'
 
 export default function App() {
   return (
@@ -13,6 +13,7 @@ export default function App() {
         <Contact />
       </main>
       <Footer />
+      <Chatbot />
     </>
   )
 }
