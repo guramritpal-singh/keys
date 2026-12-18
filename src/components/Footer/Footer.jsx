@@ -1,6 +1,8 @@
 import { useRef, useState } from 'react'
-import { business } from './business.js'
-import { Logo } from './Art.jsx'
+import Brand from '../Brand'
+import { business, telHref } from '../../data/business.js'
+import { navLinks } from '../../data/navigation.js'
+import './Footer.css'
 
 const policies = ['Accessibility Statement', 'Privacy Policy', 'Terms & Conditions']
 
@@ -14,7 +16,7 @@ const socials = [
   },
 ]
 
-export default function Footer({ links, telHref }) {
+export default function Footer() {
   const dialog = useRef(null)
   const [policy, setPolicy] = useState('')
 
@@ -26,10 +28,7 @@ export default function Footer({ links, telHref }) {
   return (
     <footer className="footer">
       <div className="footer-brand">
-        <a className="brand" href="#top">
-          <Logo />
-          <span>{business.name}</span>
-        </a>
+        <Brand />
         <div className="follow">
           <span>Follow Us</span>
           {socials.map(({ name, url, mark }) => (
@@ -45,7 +44,7 @@ export default function Footer({ links, telHref }) {
       </div>
 
       <nav className="footer-col" aria-label="Footer">
-        {links.map((link) => (
+        {navLinks.map((link) => (
           <a key={link.id} href={`#${link.id}`}>
             {link.title}
           </a>

@@ -1,3 +1,4 @@
+import './ServiceGrid.css'
 import { FobArt, SilverKeyArt, TagArt } from './TileArt.jsx'
 
 const tiles = [

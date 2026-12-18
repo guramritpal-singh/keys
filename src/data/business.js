@@ -29,3 +29,5 @@ export const services = [
     items: ['Car lockouts', 'Key and fob replacement', 'Transponder programming', 'Ignition repair'],
   },
 ]
+
+export const telHref = `tel:${business.phone.replace(/[^\d+]/g, '')}`
